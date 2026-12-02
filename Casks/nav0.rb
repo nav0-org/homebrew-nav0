@@ -1,15 +1,15 @@
 cask "nav0" do
-  version "0.5.0"
+  version "0.5.1"
 
   on_arm do
-    sha256 "68a1bd0790e3df73924bac804ec40976e7fe0b4304dd4f45863ca8e026572c5b"
-    url "https://github.com/nav0-org/nav0-browser/releases/download/v#{version}/Nav0-darwin-arm64-0.5.0.zip",
+    sha256 "5744ecef02af7274f7801a5b14159b6727cfe4d7cf92c2f08da302c16bf8112a"
+    url "https://github.com/nav0-org/nav0-browser/releases/download/v#{version}/Nav0-darwin-arm64-0.5.1.zip",
         verified: "github.com/nav0-org/nav0-browser/"
   end
 
   on_intel do
-    sha256 "e048959968d73a03c1c25fe05248bcc3d0a0c66dfd7b07a7177d57f898be38af"
-    url "https://github.com/nav0-org/nav0-browser/releases/download/v#{version}/Nav0-darwin-x64-0.5.0.zip",
+    sha256 "0ecd957e8baf21241c7bfd341f4fac9bfe30cb783a24116de00b201d15a96d18"
+    url "https://github.com/nav0-org/nav0-browser/releases/download/v#{version}/Nav0-darwin-x64-0.5.1.zip",
         verified: "github.com/nav0-org/nav0-browser/"
   end
 
